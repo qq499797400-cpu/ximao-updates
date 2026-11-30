@@ -1,5 +1,5 @@
 {
-  "version": "3.7.94",
-  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.94-client.zip",
-  "note": "修复：站点池保存后被清空、在线更新地址失效、强制洗图/POD未生效、详情采集错位等20项"
+  "version": "3.7.95",
+  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.95-client.zip",
+  "note": "3.7.95 修复：①客户站点池的 Origin/Referer 伪装规则不生效（校验 Origin 的网关直接 403）②回退 RPA 时迷你运行条不显示（miniShow ReferenceError）③通知点击监听器只增不减导致长跑变慢 ④站点池总开关关闭后再保存会把整张表清空"
 }
