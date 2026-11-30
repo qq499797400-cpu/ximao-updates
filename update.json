@@ -1,5 +1,5 @@
 {
-  "version": "3.7.102",
-  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.102-client.zip",
-  "note": "3.7.102（定版走图链）：默认模型改为 gpt-image-url——下游导入妙手直接传链，图链下载实测仅~2.5s，b64转码多余；gpt-image-2-5-pool 降为备选，image-2.5-1K 备胎。注：上游拥堵时生图40~93s波动属正常（实测），503提示模型下架换模型、502/504提示先核扣费再补图。含3.7.95~101全部修复。"
+  "version": "3.7.103",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.103-client.zip",
+  "note": "3.7.103（模型广场升级+锁死中转）：API地址锁定为官方中转 https://api.jaykou.com/v1 不可改；生图默认 GPT-Image2-1K-URL(图链,实测最快)/GPT-Image2-1K(b64)备选；思考/识图/改标题默认走你自己的 New API(GPT-6.2-ASTRA),无需再填DeepSeek；读取模型后自动选中推荐。含3.7.95~102全部修复。"
 }
