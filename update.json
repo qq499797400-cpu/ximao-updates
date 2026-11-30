@@ -1,5 +1,5 @@
 {
-  "version": "3.7.100",
-  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.100-client.zip",
-  "note": "3.7.100 关键修复：更新通道从jsdelivr(缓存7天,客户永远收到旧版3.7.94)改用raw.githubusercontent即时生效——这是3.7.95~99推上去客户却收不到的根因。另含：跑单日志三段耗时(排队/生图/下载)+排队提示提前30s+测试关重试+分段耗时+默认选推荐模型gpt-image-2-5-pool+图链302跳转修复+524提示+扣费按请求数计。"
+  "version": "3.7.101",
+  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.101-client.zip",
+  "note": "3.7.101（实测Jaykou模型池定版）：gpt-image-2 已下架(调用503 model_not_found)，请勿再用；推荐固定 gpt-image-2-5-pool(返回b64一步到位最稳)。①500/502/503/504 明确文案，503 直接提示「该模型无可用通道，去设置页换 gpt-image-2-5-pool」②推荐模型池统一为 gpt-image-2-5-pool→gpt-image-url→image-2.5-1K，老客户存过已下架模型会自动切到可用模型 ③含3.7.95~100全部修复（图链302/更新通道破jsdelivr缓存/三段耗时/扣费按请求数计等）。"
 }
