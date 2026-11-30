@@ -1,5 +1,5 @@
 {
   "version": "3.7.95",
   "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.95-client.zip",
-  "note": "3.7.95 修复：①客户站点池的 Origin/Referer 伪装规则不生效（校验 Origin 的网关直接 403）②回退 RPA 时迷你运行条不显示（miniShow ReferenceError）③通知点击监听器只增不减导致长跑变慢 ④站点池总开关关闭后再保存会把整张表清空"
+  "note": "3.7.95 修复：①站点池 Origin/Referer 伪装规则不生效（校验 Origin 的网关 403）②回退 RPA 时迷你运行条不显示 ③通知监听器泄漏致长跑变慢 ④站点池总开关关闭后再保存清空整表 ⑤【本次重点】生图成功也扣费、但只回图链（jaykou 走图链不回 base64）时，下载图链遇 302 跳转被误判「无法连接站点」，客户以为断网反复重跑重复扣费。现改为跟随跳转并把失败原因显示清楚。"
 }
