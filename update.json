@@ -1,5 +1,5 @@
 {
-  "version": "3.7.106",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.106-client.zip",
-  "note": "3.7.106（回填/标题/提示词修复）：①属性/外包装/详情图/英文标题回填失败修复——标题匹配升级三层（精确→归一化剥<escape>/空白→截断兼容），不再因标题被清洗/截断而整段跳过；②改标题chat超时45s→120s并自动重试（跑单时生图占满上游并发、chat排队超时导致中英文标题没洗的根因）；③AI输出统一剥离<escape>包裹，防标题污染；④提示词：画面严禁出现儿童/小孩（参考图有人像也去掉）、竞品对比图竞品侧必须与本品明显差异严禁雷同；⑤英文标题失败提示文案改指New API。含3.7.95~105全部修复。"
+  "version": "3.7.107",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.107-client.zip",
+  "note": "3.7.107（模型池清理）：剔除 image-2.5-1K——上游排查实锤该裸名从未配 model_mapping、第三方上游不认，留作兜底只会选到必死项。生图推荐仍为 GPT-Image2-1K / GPT-Image2-1K-URL。含3.7.95~106全部修复。"
 }
