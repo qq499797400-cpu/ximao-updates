@@ -1,5 +1,5 @@
 {
-  "version": "3.7.104",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.104-client.zip",
-  "note": "3.7.104（并发提速）：采集箱出图闸门初始并发 48→96、上限 96→256、爬升加快(成功8张+8)、下限16，遇真限流仍自动降保护；单品编辑页并发默认10→20(上限64)、每分钟限流10→60。含3.7.95~103全部修复(锁死中转+模型广场新默认+思考识图走NewAPI)。"
+  "version": "3.7.105",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.105-client.zip",
+  "note": "3.7.105（直连域名+新默认模型）：API地址锁死为直连域名 https://direct.jaykou.com/v1（绕开 Cloudflare 100s 超时，更快）；生图默认改 GPT-Image2-1K（b64本体，通吃文生图/图生图），图链备选 GPT-Image2-1K-URL，两个新模型排最前；思考/识图默认 GPT-Astra-0.07（¥0.007/最省），老名 GPT-6.2-ASTRA 保留；manifest 已加 direct 域名权限。含3.7.95~104全部修复(锁死中转+并发提速+思考识图走NewAPI)。"
 }
