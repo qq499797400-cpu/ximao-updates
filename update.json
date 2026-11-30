@@ -1,5 +1,5 @@
 {
-  "version": "3.7.105",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.105-client.zip",
-  "note": "3.7.105（直连域名+新默认模型）：API地址锁死为直连域名 https://direct.jaykou.com/v1（绕开 Cloudflare 100s 超时，更快）；生图默认改 GPT-Image2-1K（b64本体，通吃文生图/图生图），图链备选 GPT-Image2-1K-URL，两个新模型排最前；思考/识图默认 GPT-Astra-0.07（¥0.007/最省），老名 GPT-6.2-ASTRA 保留；manifest 已加 direct 域名权限。含3.7.95~104全部修复(锁死中转+并发提速+思考识图走NewAPI)。"
+  "version": "3.7.106",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.106-client.zip",
+  "note": "3.7.106（回填/标题/提示词修复）：①属性/外包装/详情图/英文标题回填失败修复——标题匹配升级三层（精确→归一化剥<escape>/空白→截断兼容），不再因标题被清洗/截断而整段跳过；②改标题chat超时45s→120s并自动重试（跑单时生图占满上游并发、chat排队超时导致中英文标题没洗的根因）；③AI输出统一剥离<escape>包裹，防标题污染；④提示词：画面严禁出现儿童/小孩（参考图有人像也去掉）、竞品对比图竞品侧必须与本品明显差异严禁雷同；⑤英文标题失败提示文案改指New API。含3.7.95~105全部修复。"
 }
