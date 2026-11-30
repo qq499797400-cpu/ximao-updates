@@ -1,5 +1,5 @@
 {
-  "version": "3.7.99",
-  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.99-client.zip",
-  "note": "3.7.99 修复：跑单日志每张图显示「排队Xs+生图Xs+下载Xs」三段耗时，卡住提示从60s提前到30s并说明\"多半是Jaykou上游排队不是断网\"——定位客户反馈的\"磨磨唧唧半天不请求\"（实测生图仅33~49s，整张193~235s，差值是上游排队2~3分钟）。含3.7.95~98全部修复。"
+  "version": "3.7.100",
+  "zip": "https://cdn.jsdelivr.net/gh/qq499797400-cpu/ximao-updates@main/ximao-v3.7.100-client.zip",
+  "note": "3.7.100 关键修复：更新通道从jsdelivr(缓存7天,客户永远收到旧版3.7.94)改用raw.githubusercontent即时生效——这是3.7.95~99推上去客户却收不到的根因。另含：跑单日志三段耗时(排队/生图/下载)+排队提示提前30s+测试关重试+分段耗时+默认选推荐模型gpt-image-2-5-pool+图链302跳转修复+524提示+扣费按请求数计。"
 }
