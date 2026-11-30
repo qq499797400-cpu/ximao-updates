@@ -1,5 +1,5 @@
 {
-  "version": "3.7.103",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.103-client.zip",
-  "note": "3.7.103（模型广场升级+锁死中转）：API地址锁定为官方中转 https://api.jaykou.com/v1 不可改；生图默认 GPT-Image2-1K-URL(图链,实测最快)/GPT-Image2-1K(b64)备选；思考/识图/改标题默认走你自己的 New API(GPT-6.2-ASTRA),无需再填DeepSeek；读取模型后自动选中推荐。含3.7.95~102全部修复。"
+  "version": "3.7.104",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.104-client.zip",
+  "note": "3.7.104（并发提速）：采集箱出图闸门初始并发 48→96、上限 96→256、爬升加快(成功8张+8)、下限16，遇真限流仍自动降保护；单品编辑页并发默认10→20(上限64)、每分钟限流10→60。含3.7.95~103全部修复(锁死中转+模型广场新默认+思考识图走NewAPI)。"
 }
