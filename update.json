@@ -1,5 +1,5 @@
 {
-  "version": "3.7.128",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.128-client.zip",
+  "version": "3.7.129",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.129-client.zip",
   "note": "3.7.108（回填保存校验全链修复，2026-12-01 真机实测）：①SKU分类报错修复——回填时显式补 cateList（缺了必被拒「请设置SKU分类数量」）；②SKU 件数/独立包装/SKU分类缺值统一给安全默认；③带父级的子属性（如厚度挂产品类型）不再乱填，父属性无子时成对跳过，避开「父级选项缺失/父子必须同设」死锁；④数值型必填属性填数字不再填「多用途」；⑤英文标题净化：& 和 × 后无空格会触发「逗号后面需要添加空格」误报（实测定位），统一替换 &→and、×→x 并截断 250 字符；⑥外包装首图三级兜底（商品图→色块图→描述图），修复「外包装类型有误」；⑦回填搜索加重试等待（每8秒一轮最多6轮），导入 finish 后搜索索引延迟不再导致整单「没找到新链接」；⑧属性对象补全 templatePid/refPid/valueUnit 完整形状。含3.7.95~107全部修复。"
 }
