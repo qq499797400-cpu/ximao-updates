@@ -1,5 +1,5 @@
 {
-  "version": "3.7.150",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.150-client.zip",
-  "note": "3.7.150（弱网批量根治，2026-12-03）：轮询回包默认轻量化（~1KB），成品图改由客户端按需单张取回（4路限流），不再出现 30 张并发每波 12MB 把弱网拖死、每 50 秒全批超时重试的死循环。服务器任务完成首轮仍带图（兼容老版本），取不到图时自动走 pool→direct 双域名下载兜底。含 3.7.149 及以前全部修复。"
+  "version": "3.7.151",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.151-client.zip",
+  "note": "3.7.151（取图提速，2026-12-03）：按需取图并发 4→8（实测并发聚合带宽约为单路 8 倍）；取图失败原地重试一次再走 URL 兜底，减少半途失败白等一轮轮询。含 3.7.150 轻量轮询/按需取图，及更早全部修复。"
 }
