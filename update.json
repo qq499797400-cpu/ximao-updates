@@ -1,5 +1,5 @@
 {
-  "version": "3.7.149",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.149-client.zip",
-  "note": "3.7.149（图链被拦兜底，2026-12-03）：①服务器结果每次轮询都带成品图 base64（此前只带一次，网络抖一下就退化成下载图链→被 VPN 拦成「下载图链失败 pool.jaykou.com」）；②客户端图链下载失败时自动改走直连源站域名重试。含 3.7.148 续跑修复、147 快失败换渠道、146 提交超时幂等重发、145 出图并发 64。"
+  "version": "3.7.150",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.150-client.zip",
+  "note": "3.7.150（弱网批量根治，2026-12-03）：轮询回包默认轻量化（~1KB），成品图改由客户端按需单张取回（4路限流），不再出现 30 张并发每波 12MB 把弱网拖死、每 50 秒全批超时重试的死循环。服务器任务完成首轮仍带图（兼容老版本），取不到图时自动走 pool→direct 双域名下载兜底。含 3.7.149 及以前全部修复。"
 }
