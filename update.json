@@ -1,5 +1,5 @@
 {
-  "version": "3.7.161",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.161-client.zip",
-  "note": "3.7.161（刷新时机管控，2026-12-04）：导入完成后不再立刻喊「完成可去看」——属性/英文标题/详情图回填全部跑完才提示「✅ 已全部回填，现在可以放心刷新页面」；回填没全齐或异常时明确提示「先别刷新，重开面板会自动补齐」，语音/通知/吉祥物话术同步分级。防客户在回填窗口期刷新导致属性/标题/描述图缺失（155 自愈仍保留兜底）。含此前全部修复（159 单锚点/160 英文标题默认开启/157 节日模板内置等）。"
+  "version": "3.7.162",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/ximao-updates/main/ximao-v3.7.162-client.zip",
+  "note": "3.7.162（VPN/CDN 下载兜底，2026-12-04）：修复沿峰客户开梯子时 cdn.jaykou.com Failed to fetch、图已生成扣费却报失败的问题。自家图链现在 CDN → pool → direct 按序去重下载（同域名不重复试，CDN/pool 单次 15s、direct 30s）；三路都失败时沿峰版再向网关按 task_id 取已生成的 b64，不重新生图、不重复扣费。错误提示补充 VPN 分流保护指引。通用版返回 CDN 链也同样享受 pool/direct 兜底。含此前全部修复。"
 }
